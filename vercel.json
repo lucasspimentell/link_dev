@@ -1,0 +1,10 @@
+{
+
+    "rewrites":[
+       {
+         "souce": "/(*/)",
+         "destination":"/"
+       }
+
+]
+}
