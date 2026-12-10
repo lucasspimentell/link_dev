@@ -64,7 +64,7 @@ export function Login() {
                         onChange={(e) => setPassword(e.target.value)}
                     />
 
-                    <button type="submit" className="h-9 bg-blue-600  rounded-md text-white font-bold text-lg border-none" >Acessar</button>
+                    <button type="submit" className="h-9 bg-blue-600  rounded-md text-white font-bold text-lg border-none cursor-pointer" >Acessar</button>
                 </form>
 
             </div>

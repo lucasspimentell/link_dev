@@ -1,7 +1,6 @@
-import { FaFacebook, FaInstagram, FaYoutube } from 'react-icons/fa'
-
 import { collection, doc, getDoc, getDocs, orderBy, query } from 'firebase/firestore'
 import { useEffect, useState } from 'react'
+import { FaFacebook, FaInstagram, FaYoutube } from 'react-icons/fa'
 import { Social } from '../../components/social'
 import { banco } from '../../service/firebaseConect'
 
@@ -79,6 +78,7 @@ export function Home() {
 
     return(
         <div className="flex flex-col w-full p-4 items-center justify-center">
+            
 
             <h1 className="text-white text-3xl font-bold mt-20 md:text-4xl" >Home</h1>
 
